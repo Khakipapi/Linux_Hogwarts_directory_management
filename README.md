@@ -33,3 +33,14 @@ For the fifth and final task, I created a script that checks for a world while t
 
 
 ![image](https://github.com/Khakipapi/Linux_Hogwarts/assets/74410806/0ba94674-8de7-4108-86c8-b11537cba5b6)
+
+## Running the search script
+
+```bash
+chmod +x parseltongue_script.sh
+./parseltongue_script.sh <directory> <string> <report_file>
+# example
+./parseltongue_script.sh . Voldemort horcrux_report.txt
+```
+
+The script uses `set -euo pipefail`, validates its input, and handles file names with spaces. Every push runs **ShellCheck** and a smoke test in GitHub Actions.
